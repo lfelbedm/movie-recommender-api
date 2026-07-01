@@ -1,0 +1,53 @@
+{
+  "model_name": "LDA",
+  "model_type": "LinearDiscriminantAnalysis",
+  "best_params": {
+    "solver": "svd"
+  },
+  "numeric_features": [
+    "user_avg_rating",
+    "user_num_ratings",
+    "user_rating_std",
+    "movie_avg_rating",
+    "movie_num_ratings",
+    "movie_rating_std",
+    "user_movie_diff",
+    "year",
+    "rating_age_days"
+  ],
+  "genre_features": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Children",
+    "Comedy",
+    "Crime",
+    "Documentary",
+    "Drama",
+    "Fantasy",
+    "Film-Noir",
+    "Horror",
+    "IMAX",
+    "Musical",
+    "Mystery",
+    "Romance",
+    "Sci-Fi",
+    "Thriller",
+    "War",
+    "Western"
+  ],
+  "pca_n_components": 10,
+  "test_metrics": {
+    "Accuracy": 0.7206,
+    "Precision": 0.7062,
+    "Recall": 0.7473,
+    "F1-Score": 0.7261,
+    "ROC-AUC": 0.7943
+  },
+  "training_date": "2026-07-01T03:33:08.701532",
+  "dataset": "MovieLens-25M (PostgreSQL)",
+  "data_source": "postgresql",
+  "target": "liked (rating >= 4)",
+  "n_train_samples": 542480,
+  "n_features": 19
+}
